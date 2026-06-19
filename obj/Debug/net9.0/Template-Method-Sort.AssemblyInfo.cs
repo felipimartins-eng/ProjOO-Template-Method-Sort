@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Template-Method-Sort")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+bc88b25a83af2a80caa90e313e648a8f980b329d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Template-Method-Sort")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Template-Method-Sort")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -11,8 +11,8 @@ namespace Template_Method_Sort.Comparers
         public override int Compare(string? a, string? b)
         {
             if (a == null && b == null) return 0;
-            if (a == null) return 1;
-            if (b == null) return -1;
+            if (a == null) return -1;
+            if (b == null) return 1;
             int lenX = a.Length;
             int lenY = b.Length;
             return lenX.CompareTo(lenY);

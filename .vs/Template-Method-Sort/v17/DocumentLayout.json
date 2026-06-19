@@ -3,16 +3,16 @@
   "WorkspaceRootPath": "C:\\Users\\felipi.martins\\Desktop\\UNIFESP\\Materias\\Programa\u00E7\u00E3o \u0026 TI\\ProjOO\\Tarefas\\Tarefa_2026-06-19_TemplateMethod_Sort\\Template-Method-Sort\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{E95836EB-A764-4559-9E6F-17E6A3742A7B}|Template-Method-Sort.csproj|c:\\users\\felipi.martins\\desktop\\unifesp\\materias\\programa\u00E7\u00E3o \u0026 ti\\projoo\\tarefas\\tarefa_2026-06-19_templatemethod_sort\\template-method-sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E95836EB-A764-4559-9E6F-17E6A3742A7B}|Template-Method-Sort.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E95836EB-A764-4559-9E6F-17E6A3742A7B}|Template-Method-Sort.csproj|c:\\users\\felipi.martins\\desktop\\unifesp\\materias\\programa\u00E7\u00E3o \u0026 ti\\projoo\\tarefas\\tarefa_2026-06-19_templatemethod_sort\\template-method-sort\\comparers\\charsizecomp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E95836EB-A764-4559-9E6F-17E6A3742A7B}|Template-Method-Sort.csproj|solutionrelative:comparers\\charsizecomp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{E95836EB-A764-4559-9E6F-17E6A3742A7B}|Template-Method-Sort.csproj|c:\\users\\felipi.martins\\desktop\\unifesp\\materias\\programa\u00E7\u00E3o \u0026 ti\\projoo\\tarefas\\tarefa_2026-06-19_templatemethod_sort\\template-method-sort\\comparers\\lastcharcomp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{E95836EB-A764-4559-9E6F-17E6A3742A7B}|Template-Method-Sort.csproj|solutionrelative:comparers\\lastcharcomp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{E95836EB-A764-4559-9E6F-17E6A3742A7B}|Template-Method-Sort.csproj|c:\\users\\felipi.martins\\desktop\\unifesp\\materias\\programa\u00E7\u00E3o \u0026 ti\\projoo\\tarefas\\tarefa_2026-06-19_templatemethod_sort\\template-method-sort\\comparers\\charsizecomp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{E95836EB-A764-4559-9E6F-17E6A3742A7B}|Template-Method-Sort.csproj|solutionrelative:comparers\\charsizecomp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{E95836EB-A764-4559-9E6F-17E6A3742A7B}|Template-Method-Sort.csproj|c:\\users\\felipi.martins\\desktop\\unifesp\\materias\\programa\u00E7\u00E3o \u0026 ti\\projoo\\tarefas\\tarefa_2026-06-19_templatemethod_sort\\template-method-sort\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E95836EB-A764-4559-9E6F-17E6A3742A7B}|Template-Method-Sort.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -22,17 +22,17 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 0,
               "Title": "CharSizeComp.cs",
               "DocumentMoniker": "C:\\Users\\felipi.martins\\Desktop\\UNIFESP\\Materias\\Programa\u00E7\u00E3o \u0026 TI\\ProjOO\\Tarefas\\Tarefa_2026-06-19_TemplateMethod_Sort\\Template-Method-Sort\\Comparers\\CharSizeComp.cs",
               "RelativeDocumentMoniker": "Comparers\\CharSizeComp.cs",
               "ToolTip": "C:\\Users\\felipi.martins\\Desktop\\UNIFESP\\Materias\\Programa\u00E7\u00E3o \u0026 TI\\ProjOO\\Tarefas\\Tarefa_2026-06-19_TemplateMethod_Sort\\Template-Method-Sort\\Comparers\\CharSizeComp.cs",
               "RelativeToolTip": "Comparers\\CharSizeComp.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAUAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-06-19T19:48:35.203Z",
               "EditorCaption": ""
@@ -52,7 +52,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\felipi.martins\\Desktop\\UNIFESP\\Materias\\Programa\u00E7\u00E3o \u0026 TI\\ProjOO\\Tarefas\\Tarefa_2026-06-19_TemplateMethod_Sort\\Template-Method-Sort\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",
