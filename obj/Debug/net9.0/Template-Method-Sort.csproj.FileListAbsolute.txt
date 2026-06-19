@@ -1,0 +1,14 @@
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\bin\Debug\net9.0\Template-Method-Sort.exe
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\bin\Debug\net9.0\Template-Method-Sort.deps.json
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\bin\Debug\net9.0\Template-Method-Sort.runtimeconfig.json
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\bin\Debug\net9.0\Template-Method-Sort.dll
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\bin\Debug\net9.0\Template-Method-Sort.pdb
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\obj\Debug\net9.0\Template-Method-Sort.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\obj\Debug\net9.0\Template-Method-Sort.AssemblyInfoInputs.cache
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\obj\Debug\net9.0\Template-Method-Sort.AssemblyInfo.cs
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\obj\Debug\net9.0\Template-Method-Sort.csproj.CoreCompileInputs.cache
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\obj\Debug\net9.0\Template-Method-Sort.dll
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\obj\Debug\net9.0\refint\Template-Method-Sort.dll
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\obj\Debug\net9.0\Template-Method-Sort.pdb
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\obj\Debug\net9.0\Template-Method-Sort.genruntimeconfig.cache
+C:\Users\felipi.martins\Desktop\UNIFESP\Materias\Programação & TI\ProjOO\Tarefas\Tarefa_2026-06-19_TemplateMethod_Sort\Template-Method-Sort\obj\Debug\net9.0\ref\Template-Method-Sort.dll
